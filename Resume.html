@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Resume</title>
-    <link rel="stylesheet" href="style.css?v=2">
+    <link rel="stylesheet" href="style.css?v=3">
     <link rel="icon" type="image/jpg" href="images/Website Pic favicon.jpg">
 
 </head>
@@ -24,7 +24,7 @@
             <li class="hideOnMobile"><a href="Resume.html">Resume</a></li>
             <li class="hideOnMobile"><a href="Projects.html">Projects</a></li>
 
-            <li class="menu-button" onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill=""><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+            <li class="menu-button" onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#FFFFFF"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
 
         </ul>
     </nav>
@@ -43,6 +43,13 @@ function hideSidebar(){
 
 
 <iframe id="myPDF" src="Kaleb Jaquez Resume Senior Year.pdf" frameborder="0"></iframe>
+
+<!-- Phones can't show a PDF inside a page, so they get a picture that opens the PDF.
+     Update images/ResumePreview.png whenever the resume PDF changes. -->
+<main class="resume-mobile">
+    <a class="button" href="Kaleb Jaquez Resume Senior Year.pdf">Open PDF</a>
+    <a href="Kaleb Jaquez Resume Senior Year.pdf"><img src="images/ResumePreview.png" width="1275" height="1650" alt="Kaleb Jaquez's resume. Tap to open the PDF."></a>
+</main>
 
 
 
